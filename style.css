@@ -1,0 +1,92 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+    color: #312e2e;
+    text-align: center;
+    padding: 2px;
+}
+/* Headings */
+h1 {
+    font-size: 35px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #1d3557;
+}
+
+/* Profile Image */
+.profile-pic {
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+     border: 3px solid blue;
+    object-fit: cover;
+    object-position: top;  
+    display: block;
+    margin: auto;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.9);
+}
+
+/* Sections */
+section {
+    background-color: lightgreen;
+    color: #000;
+    margin: 25px auto;
+    padding: 25px;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+    margin-top: 10px;
+    padding-left: 20px;
+    text-align: left;
+}
+
+li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* Contact List Items */
+.contact-me ul li {
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: blanchedalmond;
+    color: #000;
+    padding: 20px;
+    margin-top: 30px;
+    font-weight: bold;
+    border-radius: 15px;
+}
